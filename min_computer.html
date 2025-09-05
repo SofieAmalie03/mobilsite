@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="da">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="noindex" />
+    <title>Min computer</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Min computer</h1>
+      <nav>
+        <ul>
+          <li><a href="index.html">Forside</a></li>
+          <li><a href="min_computer.html">Min Computer</a></li>
+          <li><a href="operativsystemer.html">Operativsystemer</a></li>
+          <li><a href="komponenter.html">Komponenter</a></li>
+          <li><a href="galleri.html">Galleri</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <div class="box">
+        <h2>Type</h2>
+        <img src="mac.webp" alt="Billede af min computer" />
+        <p>
+          Min computer er en MacBook Pro M4 og den er super god at se Netflix
+          på.
+        </p>
+      </div>
+
+      <div class="box">
+        <h2>Specifikationer</h2>
+        <p>
+          • Chip: Apple M4 med 10-core CPU, 8-10-core GPU og 16-core Neural
+          Engine<br />
+          • Skærm: 14" Liquid Retina XDR, 120 Hz, P3 farve, HDR<br />
+          • Hukommelse: 16-32 GB Unified Memory<br />
+          • Lager: 512 GB – 2 TB SSD<br />
+          • Porte: 3× Thunderbolt 4, HDMI, SDXC, MagSafe 3, hovedtelefon<br />
+        </p>
+      </div>
+    </main>
+    <script>
+      const images = document.querySelectorAll("img");
+
+      function revealImages() {
+        const windowHeight = window.innerHeight;
+        images.forEach((img) => {
+          const imageTop = img.getBoundingClientRect().top;
+          if (imageTop < windowHeight - 50) {
+            img.classList.add("visible");
+          }
+        });
+      }
+
+      window.addEventListener("scroll", revealImages);
+      window.addEventListener("load", revealImages);
+    </script>
+
+    <footer>
+      <p>&copy; 2025 Lavet af Sofie Amalie Holst.</p>
+    </footer>
+  </body>
+</html>

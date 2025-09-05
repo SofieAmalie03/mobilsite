@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="da">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex" />
+    <title>Forside - Computere</title>
+    <meta name="robots" content="noindex" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Forside</h1>
+      <nav>
+        <ul>
+          <li><a href="index.html">Forside</a></li>
+          <li><a href="min_computer.html">Min Computer</a></li>
+          <li><a href="operativsystemer.html">Operativsystemer</a></li>
+          <li><a href="komponenter.html">Komponenter</a></li>
+          <li><a href="galleri.html">Galleri</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <h2>Computere</h2>
+      <p>
+        Et site om computeren med alt fra dens historie til dens specifikationer
+        og mine personlige præferencer, når det gælder computere og
+        computerudstyr.
+      </p>
+
+      <img src="computer-cutout.webp" alt="Computer cutout" />
+      <img src="dummy-image.webp" alt="Dummy billede" />
+
+      <h3>Min computer</h3>
+      <p>Computere i hjemmet</p>
+      <p>
+        Ni ud af ti familier ejer i 2022 en eller flere smartphones, mens knap
+        seks ud af ti familier har en tablet-pc liggende. Hele 94 procent ejer
+        en personlig computer, hvoraf fire ud af ti anvender Windows som deres
+        primære operativsystem.
+      </p>
+
+      <ul>
+        <li>Personlig computer: 94%</li>
+        <li>Windows: 40%</li>
+        <li>Tablet: 56%</li>
+        <li>Smartphone: 93%</li>
+      </ul>
+    </main>
+    <script>
+      const images = document.querySelectorAll("img");
+
+      function revealImages() {
+        const windowHeight = window.innerHeight;
+        images.forEach((img) => {
+          const imageTop = img.getBoundingClientRect().top;
+          if (imageTop < windowHeight - 50) {
+            img.classList.add("visible");
+          }
+        });
+      }
+
+      window.addEventListener("scroll", revealImages);
+      window.addEventListener("load", revealImages);
+    </script>
+
+    <footer>
+      <p>&copy; 2025 Lavet af Sofie Amalie Holst</p>
+    </footer>
+  </body>
+</html>

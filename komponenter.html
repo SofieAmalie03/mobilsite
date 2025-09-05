@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="da">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="noindex" />
+    <title>Komponenter</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Komponenter</h1>
+      <nav>
+        <ul>
+          <li><a href="index.html">Forside</a></li>
+          <li><a href="min_computer.html">Min Computer</a></li>
+          <li><a href="operativsystemer.html">Operativsystemer</a></li>
+          <li><a href="komponenter.html">Komponenter</a></li>
+          <li><a href="galleri.html">Galleri</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <div class="box">
+        <h2>Vigtige komponenter</h2>
+        <img src="grafikkort.webp" alt="CPU billede" />
+        <p>
+          CPU'en er din computers 'Central Processing Unit'. Bygger du en
+          stationær computer, vil det første valg ofte være CPU, da det afgør
+          kompatibilitet med bundkort og RAM.
+        </p>
+        <p>
+          GPU (Graphic Processing Unit) eller grafikkort er vigtigt, hvis du
+          spiller eller redigerer video. Et dedikeret grafikkort med egen RAM
+          giver mere kraft til grafik.
+        </p>
+        <p>
+          RAM (Random Access Memory) fungerer som computerens midlertidige
+          hukommelse, hvor mellemregninger opbevares. Jo mere RAM, jo flere ting
+          kan computeren håndtere samtidigt.
+        </p>
+      </div>
+
+      <div class="box">
+        <h2>Køling</h2>
+        <h3>Luftkøling</h3>
+        <img src="luft.webp" alt="Luftkøling billede" />
+        <p>
+          Luftkøling bruger ventilatorer til at føre varm luft ud og kølig luft
+          ind. Moderne luftkølere kan være næsten lydløse.
+        </p>
+
+        <h3>Vandkøling</h3>
+        <img src="vand.webp" alt="Vandkøling billede" />
+        <p>
+          Vandkøling bruger et lukket system med pumper og rør til at holde
+          temperaturen lav. Det er effektivt og kan være visuelt imponerende.
+        </p>
+      </div>
+
+      <div class="box">
+        <h2>Motherboard</h2>
+        <img src="motherboard2.webp" alt="Motherboard billede" />
+        <p>
+          Bundkortet forbinder CPU, GPU og RAM. Det er afgørende, at motherboard
+          passer til resten af hardwaren for at undgå flaskehalse.
+        </p>
+      </div>
+
+      <div class="box">
+        <h2>Processor</h2>
+        <img src="intel-chip.webp" alt="Processor billede" />
+        <p>
+          Processoren er hjernen i computeren og bestemmer, hvor hurtigt den kan
+          udføre opgaver.
+        </p>
+      </div>
+    </main>
+    <script>
+      const images = document.querySelectorAll("img");
+
+      function revealImages() {
+        const windowHeight = window.innerHeight;
+        images.forEach((img) => {
+          const imageTop = img.getBoundingClientRect().top;
+          if (imageTop < windowHeight - 50) {
+            img.classList.add("visible");
+          }
+        });
+      }
+
+      window.addEventListener("scroll", revealImages);
+      window.addEventListener("load", revealImages);
+    </script>
+
+    <footer>
+      <p>&copy; 2025 Lavet af Sofie Amalie Holst</p>
+    </footer>
+  </body>
+</html>
